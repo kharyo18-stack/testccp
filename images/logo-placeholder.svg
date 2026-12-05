@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img">
+  <rect width="160" height="160" rx="80" fill="#f0c75e"/>
+  <circle cx="80" cy="80" r="67" fill="#163b32"/>
+  <path d="M37 53h63l23 22v46H37z" fill="#fffdf8" transform="rotate(-8 80 87)"/>
+  <path d="M100 53v23h23" fill="none" stroke="#e85d3f" stroke-width="5" transform="rotate(-8 80 87)"/>
+  <path d="M53 88h50M53 99h41M53 110h28" fill="none" stroke="#163b32" stroke-linecap="round" stroke-width="5" transform="rotate(-8 80 87)"/>
+  <circle cx="117" cy="43" r="13" fill="#e85d3f"/>
+  <text x="80" y="146" fill="#163b32" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2" text-anchor="middle">LOGO</text>
+</svg>
